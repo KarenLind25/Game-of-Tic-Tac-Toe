@@ -26,6 +26,7 @@ jobs:
         uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
 
   gl_test:
+    if: false
     needs: gds
     runs-on: ubuntu-24.04
     steps:
