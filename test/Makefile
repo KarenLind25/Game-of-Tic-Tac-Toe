@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = tictactoe.v button_controller.v counter_enable.v cursor.v debouncer.v dff.v game_checker.v game_logic.v o_display.v vga_controller.v vga_renderer.v x_display.v
+PROJECT_SOURCES = tictactoe.v button_controller.v counter_enable.v cursor.v debouncer.v dff.v vga_controller.v vga_renderer.v x_display.v o_display.v game_logic.v game_checker.v
 
 ifneq ($(GATES),yes)
 
